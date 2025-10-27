@@ -898,6 +898,27 @@ config/database.yml
 *.csr
 *.der
 
+# ----- Project overrides -----
+!package.json
+!package-lock.json
+!tsconfig.json
+!next.config.mjs
+!next-env.d.ts
+!postcss.config.js
+!tailwind.config.ts
+!jest.config.ts
+!jest.setup.ts
+!app/
+!app/**
+!data/
+!data/**
+!public/
+!public/**
+!styles/
+!styles/**
+!__tests__/
+!__tests__/**
+
 # Backup files
 *.bak
 *.backup

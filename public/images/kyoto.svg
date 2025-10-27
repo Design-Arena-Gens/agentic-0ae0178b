@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="kyotoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8ba7" />
+      <stop offset="45%" stop-color="#fbc2eb" />
+      <stop offset="100%" stop-color="#a18cd1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#kyotoGradient)" rx="48" />
+  <g fill="rgba(255,255,255,0.55)">
+    <circle cx="160" cy="160" r="70" />
+    <circle cx="460" cy="120" r="40" />
+    <circle cx="620" cy="210" r="55" />
+    <path d="M120 420 C220 320, 320 520, 420 420 S620 320, 720 460 L720 600 L120 600 Z" opacity="0.55" />
+  </g>
+</svg>

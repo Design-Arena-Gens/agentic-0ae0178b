@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="capeGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f2027" />
+      <stop offset="50%" stop-color="#203a43" />
+      <stop offset="100%" stop-color="#2c5364" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#capeGradient)" rx="48" />
+  <g fill="rgba(255,255,255,0.4)">
+    <path d="M60 460 C160 360, 300 420, 400 380 C500 340, 620 360, 740 440 L740 600 L60 600 Z" />
+    <circle cx="220" cy="200" r="70" />
+    <circle cx="520" cy="120" r="45" />
+  </g>
+</svg>

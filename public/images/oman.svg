@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="omanGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3904f" />
+      <stop offset="100%" stop-color="#3b4371" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#omanGradient)" rx="48" />
+  <g fill="rgba(255,255,255,0.45)">
+    <path d="M80 420 C180 360, 320 420, 420 360 C520 300, 620 340, 720 400 L720 600 L80 600 Z" />
+    <circle cx="260" cy="200" r="70" />
+    <circle cx="560" cy="150" r="50" />
+  </g>
+</svg>

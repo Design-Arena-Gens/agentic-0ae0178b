@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="patagoniaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6dd5ed" />
+      <stop offset="100%" stop-color="#2193b0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#patagoniaGradient)" rx="48" />
+  <g fill="rgba(255,255,255,0.55)">
+    <path d="M120 480 L200 320 L260 430 L320 290 L380 420 L440 260 L500 410 L560 300 L620 440 L700 320 L700 600 L120 600 Z" />
+    <circle cx="200" cy="150" r="60" />
+    <circle cx="360" cy="120" r="40" />
+  </g>
+</svg>
